@@ -68,7 +68,7 @@ This tool does **NOT**:
 No pip. No drama. Just Python.
 
 ```sh
-git clone https://github.com/KoussayDhifi/FlaskD3coder.git
+git clone https://github.com/KoussayDhifi/flaskD3coder.git
 cd FlaskD3coder
 ```
 
